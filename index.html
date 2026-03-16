@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task</title>
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/traficStats.css" />
+    <link rel="stylesheet" href="styles/files.css" />
+    <link rel="stylesheet" href="styles/commonInfo.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo-wrapper">
+        <div class="logo">
+          <img class="logo__icon" src="assets/icons/cloud.svg" alt="" />
+          <div class="logo__text">
+            <span class="bold">traffic</span><span>mind</span>
+          </div>
+        </div>
+        <img class="user-icon" src="assets/icons/user.svg" alt="" />
+      </div>
+
+      <nav class="nav">
+        <a class="nav__item" href="#">statistics</a>
+        <div class="menu-icon" id="menu-icon"></div>
+      </nav>
+    </header>
+    <main class="main">
+      <section class="traffic-stats">
+        <div class="traffic-stat-card traffic-stat-card--active">
+          <div class="traffic-stat__title">Requests</div>
+          <div class="traffic-stat__value">4.21M</div>
+          <canvas
+            class="traffic-stat__chart"
+            id="traffic-stat-requests"
+            width="160"
+            height="40"
+          />
+        </div>
+        <div class="traffic-stat-card">
+          <div class="traffic-stat__title">Data transfer</div>
+          <div class="traffic-stat__value">550.69 GB</div>
+          <canvas
+            class="traffic-stat__chart"
+            id="traffic-stat-data-transfer"
+            width="160"
+            height="40"
+          />
+        </div>
+      </section>
+      <section class="files">
+        <div class="files__card">
+          <div class="files__card-icon-wrap">
+            <img src="assets/icons/database.svg" alt="" />
+          </div>
+          <h3>2 Storages</h3>
+          <p>Total deleted storage: 0</p>
+        </div>
+
+        <div class="files__card">
+          <div class="files__card-icon-wrap">
+            <img src="assets/icons/file.svg" alt="" />
+          </div>
+          <h3>3 Total Files</h3>
+          <p>Total deleted files: 25.25 KB</p>
+        </div>
+
+        <div class="files__card">
+          <div class="files__card-icon-wrap">
+            <img src="assets/icons/document-cloud.svg" alt="" />
+          </div>
+          <h3>25.49 KB Files Size</h3>
+          <p>25.49 KB last month</p>
+        </div>
+
+        <div class="files__card">
+          <div class="files__card-icon-wrap">
+            <img src="assets/icons/document-refresh.svg" alt="" />
+          </div>
+          <h3>0 Refresh Required</h3>
+          <span class="badge">All synced</span>
+        </div>
+      </section>
+      <section class="common-info">
+        <div class="common-info__tabs">
+          <button class="common-info__tab active">Served by</button>
+          <button class="common-info__tab">Cache status</button>
+          <button class="common-info__tab">Country</button>
+          <button class="common-info__tab">Host</button>
+          <button class="common-info__tab more">...</button>
+        </div>
+
+        <div class="common-info__details">
+          <div class="common-info__data">
+            <div class="common-info__label">Total</div>
+            <div class="common-info__value">4.21M</div>
+          </div>
+          <div
+            class="common-info__data common-info__data--dot"
+            style="--dotColor: #013edc"
+          >
+            <div class="common-info__label">Served by origin</div>
+            <div class="common-info__value">4.19M</div>
+          </div>
+          <div
+            class="common-info__data common-info__data--dot"
+            style="--dotColor: #2a78fb"
+          >
+            <div class="common-info__label">Served by Trafficr</div>
+            <div class="common-info__value">18.76k</div>
+          </div>
+        </div>
+        <div class="common-info__chart-container">
+          <canvas id="common-info__chart"></canvas>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/scripts/script.js" />
+  </body>
+</html>

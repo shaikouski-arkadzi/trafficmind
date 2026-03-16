@@ -1,0 +1,85 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-white);
+  padding: 10px 40px 15px;
+}
+
+.header__logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo__icon {
+  font-size: 50px;
+  margin-right: 8px;
+  font-weight: 500;
+  height: 30px;
+}
+
+.logo__text {
+  color: var(--color-gray-700);
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.bold {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.user-icon {
+  background-color: var(--color-gray-400);
+  border-radius: var(--border-radius-s);
+  width: 16px;
+  height: 16px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav__item {
+  text-decoration: none;
+  color: var(--color-gray-600);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.6px;
+  text-transform: uppercase;
+}
+
+.menu-icon {
+  width: 15px;
+  height: 1px;
+  background: var(--color-gray-500);
+  position: relative;
+  cursor: pointer;
+}
+
+.menu-icon::before,
+.menu-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: inherit;
+  height: inherit;
+  background: inherit;
+}
+
+.menu-icon::before {
+  top: -6px;
+}
+
+.menu-icon::after {
+  top: 6px;
+}

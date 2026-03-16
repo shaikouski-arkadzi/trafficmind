@@ -1,0 +1,24 @@
+:root {
+  --color-white: #fff;
+
+  --color-black-100: #2a2a2a;
+
+  --color-gray-100: #f9fafe;
+  --color-gray-200: #f0f1f5;
+  --color-gray-300: #d8dce3;
+  --color-gray-400: #a8a8a8;
+  --color-gray-500: #8d8d8d;
+  --color-gray-600: #626262;
+  --color-gray-700: #3c3c3c;
+
+  --color-blue-300: #8ea4bf;
+  --color-blue-400: #319df4;
+  --color-blue-500: #297dea;
+
+  --color-green-400: #60cf85;
+
+  --border-radius-round: 50%;
+  --border-radius-l: 10px;
+  --border-radius-m: 5px;
+  --border-radius-s: 2px;
+}
